@@ -1,0 +1,1 @@
+{"name": "48-we-need-to-create-the-ultimate-firebase-220916", "spec": {"port": 8000, "containers": [{"image": "", "name": "48-we-need-to-create-the-ultimate-firebase-220916", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
